@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/MailKit.SmtpPool/MailKit.SmtpPool.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/MailKit.SmtpPool.Tests/MailKit.SmtpPool.Tests.csproj" />
+  </Folder>
+</Solution>
